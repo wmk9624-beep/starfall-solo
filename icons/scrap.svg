@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="title">
+  <title id="title">廢料</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <ellipse cx="24" cy="42.5" rx="16" ry="2.3" fill="#392A29" stroke="none"/>
+    <path d="M7 16 L30 12 L32 30 L9 35 Z" fill="#715252" stroke="#E8E0D6" stroke-width="2"/>
+    <path d="M18 20 L41 17 L43 36 L20 40 Z" fill="#3E3533" stroke="#E8E0D6" stroke-width="2"/>
+    <path d="M10 28 Q7 22 9 39" stroke="#896B60" stroke-width="2"/>
+    <circle cx="14" cy="20" r="1.4" fill="#C4A882" stroke="none"/>
+    <circle cx="15" cy="28" r="1.4" fill="#C4A882" stroke="none"/>
+    <circle cx="30" cy="24" r="1.4" fill="#B5A69C" stroke="none"/>
+    <circle cx="32" cy="32" r="1.4" fill="#B5A69C" stroke="none"/>
+
+  </g>
+</svg>

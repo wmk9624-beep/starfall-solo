@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="title">
+  <title id="title">糧食</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <ellipse cx="24" cy="42.5" rx="15" ry="2.3" fill="#392A29" stroke="none"/>
+    <path d="M13 20 C12 24 11 36 13 40 C14 43 34 43 35 40 C37 36 36 24 35 20 C31 17.5 17 17.5 13 20 Z" fill="#7B6864" stroke="#E8E0D6" stroke-width="2"/>
+    <path d="M16.5 20 Q24 15 31.5 20" fill="#7E6157" stroke="#E8E0D6" stroke-width="2"/>
+    <line x1="16" y1="20" x2="32" y2="20" stroke="#C4A882" stroke-width="2"/>
+    <path d="M20 13 Q24 8.5 28 13" stroke="#E8E0D6" stroke-width="2"/>
+    <path d="M20 28 Q24 32 28 28" stroke="#6B5C56" stroke-width="1.5"/>
+
+  </g>
+</svg>

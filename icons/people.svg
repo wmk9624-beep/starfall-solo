@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="title">
+  <title id="title">人員</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <ellipse cx="24" cy="43" rx="14" ry="2.2" fill="#392A29" stroke="none"/>
+    <path d="M12 41 C12 28 18 25 24 24 C31 25 36 29 36 41 Z" fill="#7B6864" stroke="#E8E0D6" stroke-width="2"/>
+    <path d="M17 25.5 C17 17.5 24 14 24 14 C31 14 33 18.5 33 25 C28 22.5 20.5 22.5 17 25.5 Z" fill="#7E6157" stroke="#E8E0D6" stroke-width="2"/>
+    <ellipse cx="25.5" cy="21.5" rx="4" ry="4.2" fill="#1A1615" stroke="none"/>
+
+  </g>
+</svg>
